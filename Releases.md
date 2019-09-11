@@ -1,3 +1,15 @@
+# v. 0.9.102
+UI functional and cosmetic changes
+* workaround for lack of ROLE_USER not working, so after registration
+  the user is logged out and must log in again (spring security
+  behavior).
+* failed login gives error message suggesting check case of username
+  and password.
+* register screen has themed layout.
+* min password length = 6
+  max password length = 32
+* incomplete pages now say "Under construction."
+
 # v. 0.9.101
 * Force use of HTTPS.  Grails Spring Security plugin configured to send redirects such that all traffic occurs over HTTPS connection.  Tomcat configuration also changed (necessary?).
 
