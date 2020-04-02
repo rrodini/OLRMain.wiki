@@ -1,4 +1,4 @@
-# v. 1.0.000
+# v. 1.0.001 (03/31/2020)
 Cosmetic changes
 * new colors and logo
 
