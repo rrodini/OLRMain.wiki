@@ -1,3 +1,7 @@
+# v. 1.0.000
+Cosmetic changes
+* new colors and logo
+
 # v. 0.9.102
 UI functional and cosmetic changes
 * workaround for lack of ROLE_USER not working, so after registration
