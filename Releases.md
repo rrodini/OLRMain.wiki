@@ -1,3 +1,7 @@
+# v. 1.1.005 (05/06/2020)
+- added welcome page graphic
+- 'order by id' added to SQL queries
+- refactored _footer.gsp
 # v. 1.1.004 (05/01/2020)
 - major release
 - functionality to create Questions
@@ -5,6 +9,10 @@
 - functionality to add tooltips to screens
 - html pages for many areas
 - "Start Game" screen has search function to find QF for game.
+# v 1.0.004
+- added roles html page
+- tweaks to other pages
+- added gotcha html page
 # v. 1.0.001 (03/31/2020)
 Cosmetic changes
 * new colors and logo
