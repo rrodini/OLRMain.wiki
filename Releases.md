@@ -1,7 +1,13 @@
+# v. 1.1.004 (05/01/2020)
+- major release
+- functionality to create Questions
+- functionality to create Question File
+- functionality to add tooltips to screens
+- html pages for many areas
+- "Start Game" screen has search function to find QF for game.
 # v. 1.0.001 (03/31/2020)
 Cosmetic changes
 * new colors and logo
-
 # v. 0.9.102
 UI functional and cosmetic changes
 * workaround for lack of ROLE_USER not working, so after registration
